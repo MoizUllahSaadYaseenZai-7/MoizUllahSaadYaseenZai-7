@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Moiz!
+# 👋 Hello, I'm Moiz Ullah Saad Yaseen Zai!
 
 ### 💻 Information Technology Graduate | Aspiring AI Developer
 
